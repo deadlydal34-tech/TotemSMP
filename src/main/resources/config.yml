@@ -1,0 +1,3 @@
+# true = mob, fall, lava se pop hone par bhi crack padega
+# false = sirf player ke maarne par crack padega
+crack-without-player: true
